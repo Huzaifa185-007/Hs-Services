@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HS Services</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #ff6f61;
+      padding: 20px;
+      border-radius: 0 0 40px 40px;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.1rem;
+    }
+    .container {
+      padding: 30px 20px;
+    }
+    h2 {
+      color: #ff6f61;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    .service {
+      background: #fff;
+      margin: 15px auto;
+      padding: 15px;
+      border-radius: 20px;
+      max-width: 400px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .service:hover {
+      transform: scale(1.05);
+    }
+    .service h3 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: #444;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background 0.3s ease;
+    }
+    .whatsapp-btn:hover {
+      background: #1ebe5d;
+    }
+    .main-whatsapp {
+      margin: 30px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HS Services</h1>
+    <p>We provide **legal & legit services** with:</p>
+    <p>✔️ Fast & Reliable Support | ✔️ Affordable Pricing | ✔️ 24/7 Availability</p>
+  </header>
+
+  <div class="container">
+    <h2>Our Services 👇🏽</h2>
+
+    <div class="service">
+      <h3>HVAC</h3>
+      <a class="whatsapp-btn" href="https://wa.me/923407311421?text=Hi%20I%20need%20HVAC%20service">Chat on WhatsApp</a>
+    </div>
+
+    <div class="service">
+      <h3>Plumbing</h3>
+      <a class="whatsapp-btn" href="https://wa.me/923407311421?text=Hi%20I%20need%20Plumber%20service">Chat on WhatsApp</a>
+    </div>
+
+    <div class="service">
+      <h3>Water Damage</h3>
+      <a class="whatsapp-btn" href="https://wa.me/923407311421?text=Hi%20I%20need%20Water%20Damage%20service">Chat on WhatsApp</a>
+    </div>
+
+    <div class="service">
+      <h3>Window Installation</h3>
+      <a class="whatsapp-btn" href="https://wa.me/923407311421?text=Hi%20I%20need%20Window%20Installation">Chat on WhatsApp</a>
+    </div>
+
+    <div class="service">
+      <h3>Insurance (Motor Vehicle / Health)</h3>
+      <a class="whatsapp-btn" href="https://wa.me/923407311421?text=Hi%20I%20need%20Insurance%20help">Chat on WhatsApp</a>
+    </div>
+
+    <div class="service">
+      <h3>Major Pay Per Call Campaigns</h3>
+      <a class="whatsapp-btn" href="https://wa.me/923407311421?text=Hi%20I%20want%20to%20know%20about%20Pay%20Per%20Call%20Campaigns">Chat on WhatsApp</a>
+    </div>
+
+    <!-- Big main WhatsApp button -->
+    <div class="main-whatsapp">
+      <a class="whatsapp-btn" style="font-size:1.1rem; padding:15px 30px;" href="https://wa.me/923407311421?text=Hi%20I%20want%20to%20know%20more%20about%20HS%20Services">💬 Contact Me on WhatsApp</a>
+    </div>
+  </div>
+
+</body>
+</html>
